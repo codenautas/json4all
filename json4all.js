@@ -54,7 +54,7 @@ var types = root.json4allRegisteredTypes;
 var thisPlatformSkipsUndefinedInArrays = true;
 
 JSON.stringify([undefined],function(key, value){
-    if (key==='0' || key===0) {
+    if (key == 0) { // eslint-disable-line eqeqeq
         thisPlatformSkipsUndefinedInArrays = false;
     }
     return value;
