@@ -54,7 +54,7 @@ var types = root.json4allRegisteredTypes;
 var thisPlatformSkipsUndefinedInArrays = true;
 
 JSON.stringify([undefined],function(key, value){
-    if(key==='0'||key===0){ // eslint-disable-line sonarjs/different-types-comparison -- older platforms passed the array index as a number
+    if (key==='0' || key===0) {
         thisPlatformSkipsUndefinedInArrays = false;
     }
     return value;
